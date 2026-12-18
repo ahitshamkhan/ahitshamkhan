@@ -1,3 +1,5 @@
+![Profile.png](https://github.com/user-attachments/assets/35be6221-3460-4ada-84fd-b2e36905e997)
+
 <div align="center">
 
 <!-- Typing animation banner -->
